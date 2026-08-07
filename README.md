@@ -2,7 +2,7 @@
 
 I build custom tools to extract data, bypass anti-bot systems,   and automate repetitive workflows. 
 
-- 🐍 **Tech:** Python, Playwright, Requests, Pandas, JSON, BeautifulSoup
+- 🐍 **Tech:** Python, Playwright, Aiohttp, Parsel, Requests, Pandas, JSON, BeautifulSoup
 - 📊 **Expertise:** E-commerce Data, Lead Generation, & Workflow Automation
 - 🛠️ **Status:** Currently accepting new projects
 
